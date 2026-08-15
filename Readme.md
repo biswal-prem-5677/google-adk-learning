@@ -1,171 +1,133 @@
-````markdown
 # Google ADK Learning
 
-A hands-on learning repository for exploring **Google Agent Development Kit (ADK)** and modern multi-agent AI systems.
+> A hands-on repository documenting my journey into **Google Agent Development Kit (ADK)**, multi-agent systems, tool calling, orchestration, memory, structured outputs, and AI agent deployment.
 
-This repository contains my implementations, experiments, and modifications while learning how to build AI agents with Google ADK.
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Google ADK](https://img.shields.io/badge/Google-ADK-orange?logo=google)](https://google.github.io/adk-docs/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+---
+
+## About
+
+This repository contains my implementations, experiments, and modifications while learning how to build production-oriented AI agents with Google's Agent Development Kit.
+
+The goal is not only to follow tutorials, but to understand the underlying architecture and gradually turn the concepts into independent AI systems.
+
+---
 
 ## Learning Roadmap
 
-The repository currently covers the following areas:
+| Module | What I'm Learning |
+|---|---|
+| `marketing_campaign_agent` | Multi-agent orchestration and marketing workflows |
+| `tools_agent` | Tool calling and Google Search integration |
+| `multi_model` | Working with multiple AI models and providers |
+| `structured_output` | Reliable structured responses with Pydantic |
+| `sessions_and_agents` | Sessions, state, and agent memory |
+| `deploying_agents` | Deploying ADK agents |
+| `agents_and_callbacks` | Agent lifecycle and callbacks |
+| `agentspan_demo` | Durable execution and resilient agent workflows |
 
-### 1. Marketing Campaign Agent
+---
+
+## Modules
+
+### 01. Marketing Campaign Agent
 
 `marketing_campaign_agent/`
 
-A multi-agent marketing workflow covering:
+A multi-agent workflow exploring:
 
 - Market research
-- Campaign messaging
+- Campaign strategy
+- Messaging
 - Ad copy generation
-- Visual concept generation
+- Visual concepts
 - Agent orchestration
 
-### 2. Tools and Tool Calling
+### 02. Tools and Tool Calling
 
 `tools_agent/`
 
-Examples of integrating tools into AI agents, including built-in and custom tools.
+Exploring how AI agents interact with:
 
-### 3. Multi-Model Orchestration
+- Built-in tools
+- Custom tools
+- Google Search
+- External capabilities
+
+### 03. Multi-Model Orchestration
 
 `multi_model/`
 
-Experiments with using different AI models and model providers within agent workflows.
+Experiments with using different AI models and providers within agent workflows.
 
-### 4. Structured Output
+### 04. Structured Output
 
 `structured_output/`
 
-Examples of using structured schemas and Pydantic models to produce reliable agent outputs.
+Exploring reliable structured responses using:
 
-### 5. Sessions and Agents
+- Pydantic
+- Schemas
+- Structured agent outputs
+
+### 05. Sessions and Agents
 
 `sessions_and_agents/`
 
-Exploration of sessions, state management, memory, and multi-turn agent interactions.
+Learning about:
 
-### 6. Agent Deployment
+- Sessions
+- State
+- Memory
+- Multi-turn interactions
+- Agent context
+
+### 06. Agent Deployment
 
 `deploying_agents/`
 
-Experiments and learning material related to deploying ADK agents.
+Exploring the deployment of ADK agents and production-oriented workflows.
 
-### 7. Agents and Callbacks
+### 07. Agents and Callbacks
 
 `agents_and_callbacks/`
 
-Advanced agent lifecycle patterns, including callbacks and execution hooks.
+Exploring:
 
-### 8. AgentSpan / Durable Execution
+- Before-agent callbacks
+- After-agent callbacks
+- Lifecycle management
+- Logging
+- Input/output processing
+
+### 08. Durable Execution
 
 `agentspan_demo/`
 
-Exploration of durable agent execution and workflows that can recover from interruptions or failures.
+Exploring durable AI agent execution and workflows that can recover from interruptions or failures.
 
 ---
 
 ## Tech Stack
 
-- Python
-- Google Agent Development Kit (ADK)
-- Gemini
-- Google GenAI SDK
-- Pydantic
-- Python Dotenv
-- FastAPI / Uvicorn
-- Multi-agent orchestration
+- **Python**
+- **Google Agent Development Kit (ADK)**
+- **Gemini**
+- **Google Search**
+- **Pydantic**
+- **Python Dotenv**
+- **Multi-Agent Orchestration**
 
 ---
 
-## Prerequisites
-
-- Python 3.11+
-- pip
-- Google API key with access to the required Gemini models
-- Basic Python knowledge
-
----
-
-## Local Setup
-
-### 1. Clone this repository
-
-```bash
-git clone https://github.com/biswal-prem-5677/google-adk-learning.git
-cd google-adk-learning
-````
-
-### 2. Create a virtual environment
-
-```bash
-python3 -m venv .venv
-```
-
-### 3. Activate the environment
-
-Linux / macOS:
-
-```bash
-source .venv/bin/activate
-```
-
-Windows:
-
-```powershell
-.venv\Scripts\activate
-```
-
-### 4. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Configure environment variables
-
-Create a `.env` file in the project root:
-
-```env
-GOOGLE_API_KEY=YOUR_GOOGLE_API_KEY
-```
-
-Never commit `.env` or other secrets to GitHub.
-
----
-
-## Running the Agents
-
-### ADK Web UI
-
-From the repository root:
-
-```bash
-adk web .
-```
-
-Then open:
-
-```text
-http://127.0.0.1:8000
-```
-
-Select the agent you want to experiment with.
-
-### Run an Agent from the CLI
-
-For example:
-
-```bash
-adk run marketing_campaign_agent
-```
-
----
-
-## Repository Structure
+## Project Structure
 
 ```text
 google-adk-learning/
+│
 ├── agents_and_callbacks/
 ├── agentspan_demo/
 ├── deploying_agents/
@@ -174,46 +136,7 @@ google-adk-learning/
 ├── sessions_and_agents/
 ├── structured_output/
 ├── tools_agent/
+│
 ├── .gitignore
 ├── README.md
 └── requirements.txt
-```
-
----
-
-## My Learning Approach
-
-This repository is not intended to be a simple copy of tutorial material.
-
-I use the implementations as a starting point to:
-
-1. Understand the underlying ADK concepts.
-2. Rebuild and modify agent workflows.
-3. Experiment with different architectures and tools.
-4. Add my own improvements and ideas.
-5. Gradually turn the learned concepts into independent AI systems.
-
----
-
-## Attribution
-
-The initial learning material and project structure were inspired by the Google ADK tutorial series created by **Ahsan Ayaz**.
-
-Original source:
-
-https://github.com/AhsanAyaz/ai-agents-google-adk
-
-This repository is maintained separately under my own GitHub account for learning, experimentation, and further development.
-
-Please refer to the original repository and its license for the original tutorial source and attribution.
-
----
-
-## Author
-
-**Priyabrata Biswal**
-
-GitHub: https://github.com/biswal-prem-5677
-
-```
-```
