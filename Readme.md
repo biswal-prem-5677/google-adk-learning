@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/google-adk-learning/main/assets/banner.svg" alt="Google ADK Learning" width="100%"/></p>
+
 # Google ADK Learning
 
 > A hands-on repository documenting my journey into **Google Agent Development Kit (ADK)**, multi-agent systems, tool calling, orchestration, memory, structured outputs, and AI agent deployment.
