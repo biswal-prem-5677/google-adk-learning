@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="Google ADK Learning">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset=".6" stop-color="#0f1638"/><stop offset="1" stop-color="#101d44"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+<radialGradient id="o"><stop offset="0" stop-color="#fbbf24" stop-opacity=".35"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+<radialGradient id="o2"><stop offset="0" stop-color="#fb7185" stop-opacity=".35"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+<pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<filter id="gl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="270" rx="18" fill="url(#bg)"/><rect width="1200" height="270" rx="18" fill="url(#g)"/>
+<circle cx="140" cy="40" r="240" fill="url(#o)"><animate attributeName="cx" values="140;220;140" dur="13s" repeatCount="indefinite"/></circle>
+<circle cx="1050" cy="230" r="260" fill="url(#o2)"><animate attributeName="cy" values="230;170;230" dur="15s" repeatCount="indefinite"/></circle>
+<line x1="1114" y1="231" x2="1160" y2="121" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1114" y1="231" x2="1117" y2="133" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1114" y1="231" x2="1168" y2="179" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1114" y1="231" x2="997" y2="221" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1114" y1="231" x2="1037" y2="247" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1114" y1="231" x2="1165" y2="243" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1114" y1="231" x2="1129" y2="213" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="966" y2="53" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="799" y2="194" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="903" y2="193" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="967" y2="45" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="784" y2="208" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="877" y2="165" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="833" y2="22" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="768" y2="80" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="817" y2="215" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="841" y1="88" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="1083" y2="26" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="967" y2="45" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="1004" y2="64" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="972" y2="144" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="833" y2="22" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="966" y1="53" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="903" y2="193" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="784" y2="208" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="877" y2="165" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="772" y2="223" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="768" y2="80" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="817" y2="215" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="799" y1="194" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="784" y2="208" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="877" y2="165" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="972" y2="144" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="997" y2="221" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="772" y2="223" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="817" y2="215" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="903" y1="193" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1160" y1="121" x2="1083" y2="26" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1160" y1="121" x2="1115" y2="48" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1160" y1="121" x2="1117" y2="133" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1160" y1="121" x2="1168" y2="179" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1160" y1="121" x2="1165" y2="243" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1160" y1="121" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1160" y1="121" x2="1129" y2="213" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="1115" y2="48" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="1117" y2="133" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="967" y2="45" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="1004" y2="64" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1083" y1="26" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1115" y1="48" x2="1117" y2="133" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1115" y1="48" x2="1004" y2="64" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1115" y1="48" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1115" y1="48" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1115" y1="48" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1168" y2="179" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1004" y2="64" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1037" y2="247" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1165" y2="243" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1117" y1="133" x2="1129" y2="213" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1168" y1="179" x2="1165" y2="243" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1168" y1="179" x2="1129" y2="213" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="1004" y2="64" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="972" y2="144" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="833" y2="22" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="967" y1="45" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="784" y1="208" x2="877" y2="165" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="784" y1="208" x2="772" y2="223" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="784" y1="208" x2="768" y2="80" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="784" y1="208" x2="817" y2="215" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="784" y1="208" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="784" y1="208" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1004" y1="64" x2="972" y2="144" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1004" y1="64" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1004" y1="64" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1004" y1="64" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1004" y1="64" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1004" y1="64" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="972" y2="144" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="997" y2="221" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="772" y2="223" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="768" y2="80" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="817" y2="215" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="877" y1="165" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="997" y2="221" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="1037" y2="247" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="972" y1="144" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="997" y1="221" x2="1037" y2="247" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="997" y1="221" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="997" y1="221" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="997" y1="221" x2="1129" y2="213" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="772" y1="223" x2="817" y2="215" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1037" y1="247" x2="1165" y2="243" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1037" y1="247" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1037" y1="247" x2="1129" y2="213" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="833" y1="22" x2="888" y2="62" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="833" y1="22" x2="768" y2="80" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="833" y1="22" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="833" y1="22" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="888" y1="62" x2="1000" y2="84" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="888" y1="62" x2="768" y2="80" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="888" y1="62" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="888" y1="62" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="888" y1="62" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1000" y1="84" x2="1047" y2="85" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1000" y1="84" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1000" y1="84" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="768" y1="80" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1165" y1="243" x2="1129" y2="213" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1047" y1="85" x2="1007" y2="55" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1047" y1="85" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="817" y1="215" x2="814" y2="79" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="817" y1="215" x2="912" y2="203" stroke="#fbbf24" stroke-opacity=".22"/>
+<line x1="1007" y1="55" x2="955" y2="30" stroke="#fbbf24" stroke-opacity=".22"/>
+<circle cx="1114" cy="231" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="841" cy="88" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="966" cy="53" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="4.5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="799" cy="194" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="5.5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="903" cy="193" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="1160" cy="121" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="1083" cy="26" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="4.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="1115" cy="48" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="5.5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="1117" cy="133" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="1168" cy="179" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="967" cy="45" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="4.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="784" cy="208" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="5.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="1004" cy="64" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="877" cy="165" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="972" cy="144" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="4.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="997" cy="221" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="5.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="772" cy="223" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="1037" cy="247" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="833" cy="22" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="4.5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="888" cy="62" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="5.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="1000" cy="84" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="768" cy="80" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="1165" cy="243" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="4.5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="1047" cy="85" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="5.5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="817" cy="215" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="814" cy="79" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="1007" cy="55" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="4.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="955" cy="30" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="5.5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="912" cy="203" r="2.4" fill="#fbbf24"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="1129" cy="213" r="2.4" fill="#fb7185"><animate attributeName="r" values="2;4;2" dur="3.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<rect x="56" y="52" width="6" height="64" rx="3" fill="url(#t)"/>
+<text x="82" y="102" font-family="'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="54" font-weight="800" fill="url(#t)" filter="url(#gl)">Google ADK Learning</text>
+<text x="82" y="146" font-family="'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="22" fill="#e2e8f0">My learning and implementation repository for Google ADK and multi-agent</text>
+<text x="82" y="176" font-family="'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="22" fill="#e2e8f0">systems.</text>
+<rect x="82" y="208" width="181" height="30" rx="15" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".5"/><text x="172.5" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" fill="#fbbf24">agent-orchestration</text>
+<rect x="273" y="208" width="99" height="30" rx="15" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".5"/><text x="322.5" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" fill="#fbbf24">ai-agents</text>
+<rect x="382" y="208" width="75" height="30" rx="15" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".5"/><text x="419.5" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" fill="#fbbf24">gemini</text>
+<rect x="467" y="208" width="108" height="30" rx="15" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".5"/><text x="521.0" y="228" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" fill="#fbbf24">google-adk</text>
+<rect x="82" y="256" width="120" height="3" rx="1.5" fill="url(#t)"><animate attributeName="width" values="40;260;40" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
